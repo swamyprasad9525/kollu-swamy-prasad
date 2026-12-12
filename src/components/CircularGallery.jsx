@@ -531,7 +531,17 @@ export default function CircularGallery({
 }) {
     const containerRef = useRef(null);
     useEffect(() => {
-        const gallery = new GalleryController(containerRef.current, { items, bend, textColor, borderRadius, font, scrollSpeed, scrollEase });
+        const container = containerRef.current;
+        let gallery;
+        try {
+            gallery = new GalleryController(container, { items, bend, textColor, borderRadius, font, scrollSpeed, scrollEase });
+        } catch (error) {
+            // If a browser cannot create the WebGL canvas, keep the rest of the
+            // portfolio available and expose the existing certificate links.
+            if (container.querySelector('canvas')) throw error;
+            container.classList.add('gallery-unavailable');
+            return () => container.classList.remove('gallery-unavailable');
+        }
         return () => {
             gallery.destroy();
         };

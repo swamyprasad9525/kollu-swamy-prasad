@@ -127,3 +127,51 @@
     border-width: 0;
   }
 }
+/* Keep the existing design; only fit the original elements into narrow screens. */
+@media (max-width: 767px), (max-width: 950px) and (hover: none) and (pointer: coarse) {
+  #hero { min-height: 100svh; }
+
+  /* The desktop watermark exceeds the width of small screens. */
+  #hero span { font-size: min(15.5vw, 114px) !important; }
+
+  .portfolio-mark,
+  .portfolio-menu { bottom: max(16px, env(safe-area-inset-bottom)); }
+  .portfolio-mark { left: 12px; }
+  .portfolio-mark a { font-size: 1.13rem; }
+  .portfolio-menu-links {
+    flex-direction: column;
+    max-height: calc(100dvh - 112px - env(safe-area-inset-bottom));
+    max-width: calc(100vw - 32px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    align-items: stretch;
+  }
+  .portfolio-menu-links a {
+    width: 100%;
+    min-height: 44px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+  }
+
+  /* Touch screens cannot rely on desktop hover to reveal project information. */
+  #projects [id^="proj-card-"] .hover-content,
+  #projects [id^="proj-card-"] .hover-overlay { opacity: 1; transform: none; }
+  #projects .hover-content { padding: 12px; }
+  #projects .hover-content > div { gap: 6px; }
+  #projects .hover-content button { min-height: 44px; }
+  #projects .project-footer { flex-wrap: wrap; gap: 8px; }
+  .project-detail-hero h1 { font-size: clamp(1.9rem, 7vw, 2.55rem) !important; overflow-wrap: anywhere; }
+
+  #gallery { height: auto; }
+  #gallery .certificate-stage { height: clamp(280px, 80vw, 460px) !important; }
+
+  #education .education-title { min-width: 0; }
+
+  #contact .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  #contact .contact-grid > div { padding: 14px; min-width: 0; }
+  #contact .contact-row { gap: 9px; }
+  #contact .contact-row > :first-child { width: 40px; height: 40px; flex: none; }
+  #contact .contact-row > :last-child { flex: none; }
+  #contact .contact-value { min-width: 0; overflow-wrap: anywhere; }
+}
