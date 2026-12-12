@@ -70,7 +70,7 @@ const ProjectDetail = () => {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8 }}
-        className="relative w-full h-[70vh] min-h-[400px] overflow-hidden"
+        className="project-detail-hero relative w-full h-[70vh] min-h-[400px] overflow-hidden"
       >
         <img 
           src={project.thumbnail} 
@@ -183,7 +183,7 @@ const ProjectDetail = () => {
             </motion.div>
 
             <motion.div variants={fadeInUp} className="flex flex-col gap-3">
-              <a 
+              {project.live && <a
                 href={ensureAbsoluteUrl(project.live)} 
                 target="_blank" 
                 rel="noreferrer"
@@ -202,7 +202,7 @@ const ProjectDetail = () => {
                 onClick={(e) => project.live === '#' && e.preventDefault()}
               >
                 View Live <ExternalLink size={16} strokeWidth={2.5} />
-              </a>
+              </a>}
               <a 
                 href={ensureAbsoluteUrl(project.github)} 
                 target="_blank" 

@@ -224,7 +224,7 @@ const Projects = () => {
 
       {/* Enhancement 8 - Bottom CTA upgrade */}
       <div className="relative z-10 max-w-[2000px] mx-auto w-full mt-24">
-        <div className="flex justify-center items-center gap-4">
+        <div className="project-footer flex justify-center items-center gap-4">
           <span style={{ fontSize: '14px', color: 'rgba(255,255,255,0.4)' }}>
             Interested in working together?
           </span>

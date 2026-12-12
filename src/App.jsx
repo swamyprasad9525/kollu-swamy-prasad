@@ -29,7 +29,7 @@ const Home = () => (
         </h2>
         <div style={{ width:'56px', height:'2px', background:'#f59e0b', borderRadius:'2px', margin:'0 auto' }} />
       </div>
-      <div style={{ height: '600px', position: 'relative' }}>
+      <div className="certificate-stage" style={{ height: '600px', position: 'relative' }}>
         <CircularGallery
           bend={3}
           textColor="#131111ff"

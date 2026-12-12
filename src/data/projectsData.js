@@ -19,6 +19,23 @@ export const projectsData = [
     live: 'https://swamyslabs.vercel.app'
   },
   {
+    slug: 'msrs-gifts-shop',
+    title: 'MSRS Gifts Shop — Retail Management System',
+    thumbnail: '/thumbnails/msrs-gifts-shop.svg',
+    tags: ['Python', 'Django', 'PostgreSQL', 'HTMX'],
+    year: '2026',
+    type: 'Web Application',
+    status: 'Source available',
+    overview: 'A gift-shop storefront and staff workspace for product browsing, counter sales, and inventory.',
+    features: [
+      'Product catalogue and cart',
+      'Staff point-of-sale workflow for counter sales',
+      'Stock ledger and inventory management',
+      'Click-and-collect order workflow'
+    ],
+    github: 'https://github.com/swamyprasad9525/msrs'
+  },
+  {
     slug: 'rmp-minds',
     title: 'RMP Minds — AI Health Diet Assistant',
     thumbnail: '/thumbnails/rmpmainds.png', // noted spelling 'mainds' from user prompt

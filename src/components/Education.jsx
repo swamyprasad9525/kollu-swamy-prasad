@@ -123,7 +123,7 @@ const Education = () => {
                                         {/* Right: Content Area */}
                                         <div className="md:col-span-9 flex flex-col relative z-10">
                                             <div className="flex justify-between items-start mb-3 flex-wrap gap-4">
-                                                <div className="flex-1 min-w-[200px]">
+                                                <div className="education-title flex-1 min-w-[200px]">
                                                     <h3 className="text-2xl font-black text-[#0a0a0a] leading-tight mb-2 tracking-tight">
                                                         {edu.degree}
                                                     </h3>

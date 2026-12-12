@@ -115,7 +115,7 @@ const Contact = () => {
                 </div>
 
                 {/* Info Cards Grid - Now centered and re-aligned */}
-                <div className="grid md:grid-cols-2 gap-6 items-start mb-16">
+                <div className="contact-grid grid md:grid-cols-2 gap-6 items-start mb-16">
                     {infoCards.map((card, i) => (
                         <motion.div
                             key={card.id}
@@ -127,7 +127,7 @@ const Contact = () => {
                             className="group relative p-6 rounded-[20px] bg-white/[0.03] border border-white/[0.07] hover:bg-white/[0.06] hover:border-amber-500/30 transition-all duration-300 cursor-pointer shadow-xl hover:shadow-black/40 text-left"
                             onClick={() => card.type === 'link' && window.open(card.link, '_blank')}
                         >
-                            <div className="flex items-center gap-5">
+                            <div className="contact-row flex items-center gap-5">
                                 <div className={`w-14 h-14 rounded-2xl flex items-center justify-center border transition-all duration-500 ${
                                     card.color === 'amber' ? 'bg-amber-500/10 border-amber-500/20 text-amber-500 shadow-[0_0_15px_rgba(245,158,11,0.1)]' :
                                     card.color === 'blue' ? 'bg-blue-500/10 border-blue-500/20 text-blue-500 shadow-[0_0_15px_rgba(59,130,246,0.1)]' :
@@ -137,7 +137,7 @@ const Contact = () => {
                                     <card.icon size={24} />
                                 </div>
 
-                                <div className="flex-1">
+                                <div className="contact-value flex-1">
                                     <h4 className="text-white text-base font-black mb-1 tracking-tight">{card.title}</h4>
                                     <p className={`text-sm font-bold mb-1 tracking-wide ${
                                         card.color === 'amber' ? 'text-amber-500' :
