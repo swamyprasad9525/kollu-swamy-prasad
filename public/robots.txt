@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kollu-swamy-prasad.vercel.app/sitemap.xml
