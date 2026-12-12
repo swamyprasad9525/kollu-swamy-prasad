@@ -1,9 +1,0 @@
-{
-  "redirects": [
-    { "source": "/resume.jpg", "destination": "/#contact", "permanent": false },
-    { "source": "/projects/recipe-community", "destination": "/#projects", "permanent": false }
-  ],
-  "rewrites": [
-    { "source": "/projects/:slug", "destination": "/index.html" }
-  ]
-}
